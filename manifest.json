@@ -1,0 +1,8 @@
+{
+  "id": "in.kouzu.archive.lossless",
+  "name": "Archive Lossless",
+  "version": "1.0.0",
+  "description": "Free original WAV and FLAC music from Internet Archive",
+  "resources": ["search", "stream"],
+  "allowDownloads": 0
+}
